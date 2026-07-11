@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavya Vadlakonda | Portfolio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Kavya Portfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<section id="home">
+
+    <h1>Hi, I'm Kavya Vadlakonda</h1>
+
+    <h2>Artificial Intelligence & Machine Learning Student</h2>
+
+    <p>
+        Passionate about AI, Machine Learning, Python and Web Development.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#contact">
+            <button>Hire Me</button>
+        </a>
+
+        <a href="/static/resume.pdf" download>
+            <button>Download Resume</button>
+        </a>
+    </div>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am pursuing B.Tech in Artificial Intelligence and Machine Learning at
+Malla Reddy Engineering College for Women.
+I enjoy building AI-powered applications and modern web applications.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div>Python</div>
+<div>Java</div>
+<div>HTML</div>
+<div>CSS</div>
+<div>JavaScript</div>
+<div>Machine Learning</div>
+<div>MongoDB</div>
+<div>SQL</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>AI Spam Filtering System</h3>
+
+<p>Machine Learning based spam detection using NLP.</p>
+
+</div>
+
+<div class="project">
+
+<h3>Flood Prediction Dashboard</h3>
+
+<p>AI powered flood monitoring dashboard.</p>
+
+</div>
+
+<div class="project">
+
+<h3>Crude Oil Price Prediction</h3>
+
+<p>Prediction using Machine Learning algorithms.</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<p>Email : kavyavadlakonda63@gmail.com</p>
+
+<p>Phone : +91 XXXXXXXXXX</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Kavya Vadlakonda</p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
